@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة الإدارة | غسيل سيارات</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style> body { font-family: 'Cairo', sans-serif; } </style>
+</head>
+<body class="bg-gray-100 flex min-h-screen">
+    <aside class="w-64 bg-gray-900 text-white p-6 hidden lg:block">
+        <div class="font-bold text-xl mb-8 flex items-center gap-2">
+            <i class="fas fa-car-side text-blue-500"></i> لوحة الإدارة
+        </div>
+        <nav class="space-y-4">
+            <a href="#" class="block p-3 bg-blue-600 rounded-lg">الإحصائيات</a>
+            <a href="#" class="block p-3 hover:bg-gray-800 rounded-lg">الموظفون</a>
+            <a href="#" class="block p-3 hover:bg-gray-800 rounded-lg">الطلبات</a>
+            <a href="index.html" class="block p-3 text-red-400">خروج</a>
+        </nav>
+    </aside>
+
+    <main class="flex-1 p-8">
+        <h1 class="text-2xl font-bold mb-8">نظرة عامة</h1>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+            <div class="bg-white p-6 rounded-2xl shadow-sm">
+                <p class="text-gray-500">إجمالي الطلبات</p>
+                <h3 class="text-3xl font-bold">1,250</h3>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-sm">
+                <p class="text-gray-500">الموظفون</p>
+                <h3 class="text-3xl font-bold">48</h3>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-sm">
+                <p class="text-gray-500">الأرباح</p>
+                <h3 class="text-3xl font-bold">15,400 ر.س</h3>
+            </div>
+        </div>
+        
+        <div class="bg-white rounded-2xl shadow-sm overflow-hidden">
+            <div class="p-6 border-b font-bold">آخر النشاطات</div>
+            <table class="w-full text-right">
+                <thead class="bg-gray-50 text-sm">
+                    <tr>
+                        <th class="p-4">المستخدم</th>
+                        <th class="p-4">الخدمة</th>
+                        <th class="p-4">الحالة</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y">
+                    <tr>
+                        <td class="p-4">فهد العتيبي</td>
+                        <td class="p-4">غسيل بخار</td>
+                        <td class="p-4 text-green-600">مكتمل</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+</body>
+</html>
